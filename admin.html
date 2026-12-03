@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Secret Santa – Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+  <header class="site">
+    <h1>🎅 Secret Santa – Admin</h1>
+    <nav><a href="index.html">Participant site</a><button class="link hidden" id="logout">Log out</button></nav>
+  </header>
+  <main>
+    <div id="banner"></div>
+
+    <div id="login-card" class="card">
+      <h2>Admin login</h2>
+      <form id="admin-form">
+        <label for="a-pw">Admin password</label>
+        <input id="a-pw" type="password" required autocomplete="current-password">
+        <button type="submit">Log in</button>
+      </form>
+    </div>
+
+    <div id="panel" class="hidden">
+      <div class="card">
+        <h2>Status</h2>
+        <p class="muted">You can see who has registered and answered. Answers and pairings are never shown here.</p>
+        <p id="summary"></p>
+        <ul class="plain" id="people"></ul>
+      </div>
+      <div class="card">
+        <h2>Draw</h2>
+        <div class="row-actions" id="actions"></div>
+      </div>
+    </div>
+    <div id="msg"></div>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

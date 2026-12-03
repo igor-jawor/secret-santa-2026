@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secret Santa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+  <header class="site"><h1>🎅 Secret Santa</h1></header>
+  <main>
+    <div id="banner"></div>
+
+    <div id="pin-card" class="card hidden">
+      <h2>You're in! 🎄</h2>
+      <p>This is your personal PIN. You need it (with your email) to log in. It was also emailed to you.</p>
+      <div class="pin" id="pin-value"></div>
+      <a class="btn" href="dashboard.html">Continue</a>
+    </div>
+
+    <div id="auth-card" class="card">
+      <div class="tabs">
+        <button type="button" id="tab-join" class="active">Join</button>
+        <button type="button" id="tab-login" class="secondary">Log in</button>
+      </div>
+
+      <form id="join-form">
+        <label for="j-name">Your name</label>
+        <input id="j-name" required maxlength="60" autocomplete="name">
+        <label for="j-email">Email</label>
+        <input id="j-email" type="email" required maxlength="120" autocomplete="email">
+        <label for="j-code">Group code</label>
+        <input id="j-code" required autocomplete="off">
+        <p class="muted">Your email is only used to send you your PIN and match.</p>
+        <button type="submit">Join Secret Santa</button>
+      </form>
+
+      <form id="login-form" class="hidden">
+        <label for="l-email">Email</label>
+        <input id="l-email" type="email" required autocomplete="email">
+        <label for="l-pin">PIN</label>
+        <input id="l-pin" required inputmode="numeric" autocomplete="off">
+        <button type="submit">Log in</button>
+      </form>
+      <div id="msg"></div>
+    </div>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
