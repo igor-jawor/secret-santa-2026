@@ -12,9 +12,19 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--ink);
-  background: var(--cream);
+  background: linear-gradient(180deg, #14253f 0%, #274a6d 55%, #3d6a8e 100%) fixed;
   line-height: 1.5;
+  min-height: 100vh;
 }
+canvas.snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+header.site, main { position: relative; z-index: 1; }
 header.site {
   background: var(--red);
   color: #fff;
